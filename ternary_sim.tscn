@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://c7w1s1i7b6m2b"]
+
+[ext_resource type="Script" uid="uid://blsd1dd581ti5" path="res://PowerLine.gd" id="1_43kex"]
+
+[node name="TernarySim" type="Node2D" unique_id=85912866]
+script = ExtResource("1_43kex")

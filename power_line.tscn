@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://bo3xgrm6lrsa8"]
+
+[node name="PowerLine" type="Node2D" unique_id=1404916094]
+
+[node name="Line2D" type="Line2D" parent="." unique_id=952362429]
+default_color = Color(1, 0, 0, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
